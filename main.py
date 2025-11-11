@@ -14,7 +14,7 @@ def main_menu():
         print("D. Delete Task")
         print("E. Exit")
 
-        choice = input("👉 Enter your choice: ").strip().upper()
+        choice = input(" Enter your choice: ").strip().upper()
 
         if choice == "A":
             add_task()
@@ -28,11 +28,11 @@ def main_menu():
             print("👋 Goodbye!")
             break
         else:
-            print("❌ Invalid choice. Try again.")
+            print(" Invalid choice. Try again.")
 
 if __name__ == "__main__":
     start = input("Start Task Manager? (y/n): ").lower()
     if start == "y":
         main_menu()
     else:
-        print("👋 Exiting program.")
+        print("Exiting program.")
